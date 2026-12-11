@@ -6,7 +6,7 @@ halflife week 4!!! I made a mini E-reader that can hold 1 book and be used as a 
 - includes button to go back a page
 - is rechargeable!
 - can last maybe 6 weeks between charges (I haven't tested yet, just based on a rough calculation)
-- brain is a raspberry beetle ( I thing it has like the same chip as a pico)
+- brain is a raspberry beetle ( I think it has like the same chip as a pico)
 - brain goes into sleep mode when not actively in use to save power 
 ## Wireing
 Here is a picture of the secmatic:
